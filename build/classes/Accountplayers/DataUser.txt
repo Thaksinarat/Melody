@@ -1,0 +1,8 @@
+hoya;84210;KK;62
+okane;117114;Yoasobi;1
+new;new;Honkai;1
+test;555;Mini;31
+yuri;123456;UII;32
+yui;5522;Melody;1
+hoya;5555;Melody;1
+hoy;5555;Melody;1

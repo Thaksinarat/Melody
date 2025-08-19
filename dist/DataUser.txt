@@ -1,0 +1,3 @@
+hoya;84210;KK;62
+okane;117114;Yoasobi;1
+new;new;Honkai;1
